@@ -1,0 +1,102 @@
+LightRAG demo log file: D:\RAG\lightrag_demo.log
+
+Deleting old file:: D:\RAG\openai_lightrag\graph_chunk_entity_relation.graphml
+Deleting old file:: D:\RAG\openai_lightrag\kv_store_doc_status.json
+Deleting old file:: D:\RAG\openai_lightrag\kv_store_full_docs.json
+Deleting old file:: D:\RAG\openai_lightrag\kv_store_text_chunks.json
+Deleting old file:: D:\RAG\openai_lightrag\vdb_chunks.json
+Deleting old file:: D:\RAG\openai_lightrag\vdb_entities.json
+Deleting old file:: D:\RAG\openai_lightrag\vdb_relationships.json
+INFO: Created new empty graph
+INFO:nano-vectordb:Init {'embedding_dim': 1536, 'metric': 'cosine', 'storage_file': 'D:\\RAG\\openai_lightrag\\vdb_entities.json'} 0 data
+INFO:nano-vectordb:Init {'embedding_dim': 1536, 'metric': 'cosine', 'storage_file': 'D:\\RAG\\openai_lightrag\\vdb_relationships.json'} 0 data
+INFO:nano-vectordb:Init {'embedding_dim': 1536, 'metric': 'cosine', 'storage_file': 'D:\\RAG\\openai_lightrag\\vdb_chunks.json'} 0 data
+WARNING: Rerank is enabled but no rerank_model_func provided. Reranking will be skipped.
+INFO: Process 9984 KV load full_docs with 0 records
+INFO: Process 9984 KV load text_chunks with 0 records
+INFO: Process 9984 KV load llm_response_cache with 40 records
+INFO: Process 9984 doc status load doc_status with 0 records
+Loading file: ArunKumar.pdf
+Total Chunks: 3
+INFO: Stored 1 new unique documents
+INFO: Storage Initialization completed!
+INFO: Processing 1 document(s)
+INFO: Extracting stage 1/1: D:/RAG/SimpleLightRag/files/ArunKumar.pdf
+INFO: Processing d-id: doc-3ecd02628f35a40aa7cb8b72f04d4835
+INFO: limit_async: 8 new workers initialized
+INFO: Chunk 1 of 1 extracted 9 Ent + 8 Rel
+INFO: Merging stage 1/1: D:/RAG/SimpleLightRag/files/ArunKumar.pdf
+INFO: Processing: 9 entities and 8 relations (async: 8)
+INFO: Writing graph with 9 nodes, 8 edges
+INFO: In memory DB persist to disk
+INFO: Completed processing file 1/1: D:/RAG/SimpleLightRag/files/ArunKumar.pdf
+INFO: Document processing pipeline completed
+INFO: Stored 1 new unique documents
+INFO: Processing 1 document(s)
+INFO: Extracting stage 1/1: D:/RAG/SimpleLightRag/files/ArunKumar.pdf
+INFO: Processing d-id: doc-906559ba4accfb4e3ce01110f823b003
+INFO: Chunk 1 of 1 extracted 11 Ent + 9 Rel
+INFO: Merging stage 1/1: D:/RAG/SimpleLightRag/files/ArunKumar.pdf
+INFO: Processing: 11 entities and 9 relations (async: 8)
+INFO: Merge N: Nokia Networks | 1+1
+INFO: Merge N: C++ | 1+1
+INFO: Merge N: Python | 1+1
+INFO: Merge E: C++ - Nokia Networks | 1+1
+INFO: Writing graph with 17 nodes, 16 edges
+INFO: In memory DB persist to disk
+INFO: Completed processing file 1/1: D:/RAG/SimpleLightRag/files/ArunKumar.pdf
+INFO: Document processing pipeline completed
+INFO: Stored 1 new unique documents
+INFO: Processing 1 document(s)
+INFO: Extracting stage 1/1: D:/RAG/SimpleLightRag/files/ArunKumar.pdf
+INFO: Processing d-id: doc-26e5a6e4618083d7c84317d1f30e163f
+INFO: Chunk 1 of 1 extracted 12 Ent + 10 Rel
+INFO: Merging stage 1/1: D:/RAG/SimpleLightRag/files/ArunKumar.pdf
+INFO: Processing: 12 entities and 10 relations (async: 8)
+INFO: Merge N: GoldNest | 1+1
+INFO: Writing graph with 28 nodes, 26 edges
+INFO: In memory DB persist to disk
+INFO: Completed processing file 1/1: D:/RAG/SimpleLightRag/files/ArunKumar.pdf
+INFO: Document processing pipeline completed
+Inserted 3 chunks from folder: D:/RAG/SimpleLightRag/files/
+
+=====================
+Query mode: local
+=====================
+### Education Background of Arun Kumar A B
+
+Arun Kumar A B is pursuing his M.Tech Integrated in Software Technology at VIT (Vellore Institute of Technology). As of now, he is expected to complete his program in 2024.
+
+### Summary
+
+VIT serves as the institution for his Master's degree, emphasizing his specialization in Software Technology.
+
+### References
+- [KG] D:/RAG/SimpleLightRag/files/ArunKumar.pdf
+
+=====================
+Query mode: global
+=====================
+### Education of Arun Kumar A B
+
+Arun Kumar A B completed his M.Tech Integrated in Software Technology at VIT (Vellore Institute of Technology). He has a CGPA of 8.57 and his studies span from 2019 to 2024.
+
+### Current Status
+
+As of now, he is still enrolled at VIT, enhancing his knowledge and skills in the field of Software Technology.
+
+### References
+
+- [KG] D:/RAG/SimpleLightRag/files/ArunKumar.pdf
+- [KG] D:/RAG/SimpleLightRag/files/ArunKumar.pdf
+
+=====================
+Query mode: hybrid
+=====================
+Arun Kumar A B completed his M.Tech Integrated in Software Technology at VIT (Vellore Institute of Technology). He has a CGPA of 8.57 and has been enrolled in this program from 2019 to 2024.
+
+### References
+- [KG] D:/RAG/SimpleLightRag/files/ArunKumar.pdf
+INFO: Storage Finalization completed!
+
+Done!

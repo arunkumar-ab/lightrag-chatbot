@@ -1,0 +1,54 @@
+{
+  "doc-3ecd02628f35a40aa7cb8b72f04d4835": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-3ecd02628f35a40aa7cb8b72f04d4835"
+    ],
+    "content": "Arun Kumar A B\n/githubGitHub | /linkedinLinkedIn | /globeLeetcode | /envelopeabarunkumarab13@gmail.com | /mobile7904252862\nEDUCATION\nM.Tech Integrated in Software Technology, VIT CGPA: 8.57 2019 - 2024\nSKILLS\nLanguages and Frameworks: Python, MySQL, ReactJs, .Net Core, NodeJs, Java, C++,Docker\nTools: VS Code, NetBeans, Git, PostgreSQL, Mobaxterm\nProblem Solving: Solved 300+ problems on Leetcode\nEXPERIENCE\nTCS - Systems Engineer ReactJs, .Net Core, Machine Learning\nNovember 2024 - Present\n• Built a full-stack application and developed AI and ML models, including Mobile Price Prediction and\nExploratory Data Analysis (EDA) for data insights.\n• Implemented a K-Means clustering algorithm from scratch to analyze and group data points, demon-\nstrating strong understanding of machine learning fundamentals and algorithmic optimization.\nNokia Networks - Student Trainee C++, Python November 2023 - June 2024",
+    "content_summary": "Arun Kumar A B\n/githubGitHub | /linkedinLinkedIn | /globeLeetcode | /envelopeabarunkumarab13@gmail.com | /mobile7904252862\nEDUCATION\nM.Tech Integrated in Software Technology, VIT CGPA: 8.57 2019 - 2024\nSKILLS\nLanguages and Frameworks: Python, MySQL, ...",
+    "content_length": 909,
+    "created_at": "2025-08-25T13:58:06.152375+00:00",
+    "updated_at": "2025-08-25T13:58:49.380561+00:00",
+    "file_path": "D:\\RAG\\SimpleLightRag\\files\\ArunKumar.pdf"
+  },
+  "doc-906559ba4accfb4e3ce01110f823b003": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-906559ba4accfb4e3ce01110f823b003"
+    ],
+    "content": "strating strong understanding of machine learning fundamentals and algorithmic optimization.\nNokia Networks - Student Trainee C++, Python November 2023 - June 2024\n• Developed functions for decoding and encoding messages in 5G-SA mode within a framework to facilitate\ntransmission and reception via the XN interface in the 5G architecture.\n• Leveraged socket programming to establish communication sockets and crafted test suites to simulate speciﬁc\nscenarios like XN Setup and XN handover, ensuring robust message handling.\nTPF - Intern Java, Swing, PostgreSQL June 2022 - July 2022\n• Designed and developed an extensive asset management system, tracking the lifecycle and status of over 300\ncompany assets.\n• Contributed system ﬂow diagrams to enhance deployment and development processes. Led the design and\nimplementation of backend logic for updating asset status.\nPROJECTS\nGoldNest SQL, ReactJs, .Net Core, SMSS Feb 2025 - March 2025",
+    "content_summary": "strating strong understanding of machine learning fundamentals and algorithmic optimization.\nNokia Networks - Student Trainee C++, Python November 2023 - June 2024\n• Developed functions for decoding and encoding messages in 5G-SA mode within a framew...",
+    "content_length": 939,
+    "created_at": "2025-08-25T13:58:49.453846+00:00",
+    "updated_at": "2025-08-25T13:59:17.476903+00:00",
+    "file_path": "D:\\RAG\\SimpleLightRag\\files\\ArunKumar.pdf"
+  },
+  "doc-26e5a6e4618083d7c84317d1f30e163f": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-26e5a6e4618083d7c84317d1f30e163f"
+    ],
+    "content": "implementation of backend logic for updating asset status.\nPROJECTS\nGoldNest SQL, ReactJs, .Net Core, SMSS Feb 2025 - March 2025\n• Developed a Loan Management System for pawnbrokers, enabling eﬃcient customer, loan, and item manage-\nment.\n• Designed role-based dashboards with Admin and User access, allowing admins to view analytics (e.g., total\nloans, interest earned) while restricting users to loan creation and search functionalities.\n• Integrated advanced ﬁltering and reporting features , enabling loan ﬁltering by date range, status, and\ncustomer details for better decision-making.\nACHIEVEMENTS\n• 2nd place in reverse coding competition, demonstrating adept problem-solving under time constraints.\n• 31st place in Nokia Code Rally, excelling in competitive coding among 480 participants.",
+    "content_summary": "implementation of backend logic for updating asset status.\nPROJECTS\nGoldNest SQL, ReactJs, .Net Core, SMSS Feb 2025 - March 2025\n• Developed a Loan Management System for pawnbrokers, enabling eﬃcient customer, loan, and item manage-\nment.\n• Designed ...",
+    "content_length": 796,
+    "created_at": "2025-08-25T13:59:17.559962+00:00",
+    "updated_at": "2025-08-25T13:59:54.663057+00:00",
+    "file_path": "D:\\RAG\\SimpleLightRag\\files\\ArunKumar.pdf"
+  },
+  "doc-b45fd9d264e75a41ad16ebbe0da85c4e": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-b45fd9d264e75a41ad16ebbe0da85c4e"
+    ],
+    "content": "Name Age College Area Arun 23 VIT Gudiyatham Teja 23 CIT Chennai Sarath 22 SRM Chennai Tirth 23 VIT Bhopal",
+    "content_summary": "Name Age College Area Arun 23 VIT Gudiyatham Teja 23 CIT Chennai Sarath 22 SRM Chennai Tirth 23 VIT Bhopal",
+    "content_length": 106,
+    "created_at": "2025-09-19T09:39:45.556637+00:00",
+    "updated_at": "2025-09-19T09:40:33.425198+00:00",
+    "file_path": "D:/RAG/SimpleLightRag/files/Name.docx"
+  }
+}

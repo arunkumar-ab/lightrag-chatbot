@@ -1,0 +1,16 @@
+{
+  "chunk-b45fd9d264e75a41ad16ebbe0da85c4e": {
+    "tokens": 34,
+    "content": "Name Age College Area Arun 23 VIT Gudiyatham Teja 23 CIT Chennai Sarath 22 SRM Chennai Tirth 23 VIT Bhopal",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-b45fd9d264e75a41ad16ebbe0da85c4e",
+    "file_path": "D:/RAG/SimpleLightRag/files/Name.docx",
+    "llm_cache_list": [
+      "default:extract:f3b072f2318f27a0e840c462300a22f2",
+      "default:extract:ab4d37018ba6fa730bbefb86837910bd"
+    ],
+    "create_time": 1758274785,
+    "update_time": 1758274820,
+    "_id": "chunk-b45fd9d264e75a41ad16ebbe0da85c4e"
+  }
+}

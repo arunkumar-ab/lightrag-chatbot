@@ -1,0 +1,260 @@
+INFO: Faiss index loaded with 10 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_entities.index
+INFO: Faiss index loaded with 11 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_relationships.index
+INFO: Faiss index loaded with 1 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_chunks.index
+WARNING: Rerank is enabled but no rerank_model_func provided. Reranking will be skipped.
+INFO: Process 26764 KV load full_docs with 0 records
+INFO: Process 26764 KV load text_chunks with 0 records
+INFO: Process 26764 KV load llm_response_cache with 0 records
+INFO: Process 26764 doc status load doc_status with 0 records
+INFO: Connected to chunk-entity-relation at neo4j://127.0.0.1:7687
+INFO: Connected to chunk-entity-relation at neo4j://127.0.0.1:7687
+INFO: Storage Initialization completed!
+INFO: Stored 1 new unique documents
+INFO: Processing 1 document(s)
+INFO: Extracting stage 1/1: D:\RAG\openai_lightrag\Name.docx
+INFO: Processing d-id: doc-b45fd9d264e75a41ad16ebbe0da85c4e
+INFO: limit_async: 8 new workers initialized
+INFO: limit_async: 4 new workers initialized
+INFO:  == LLM cache == saving: default:extract:f3b072f2318f27a0e840c462300a22f2
+INFO:  == LLM cache == saving: default:extract:0114d5ff97e47cff7660e1cc55b8408f
+INFO: Chunk 1 of 1 extracted 10 Ent + 11 Rel
+INFO: Merging stage 1/1: D:\RAG\openai_lightrag\Name.docx
+INFO: Processing: 10 entities and 11 relations (async: 8)
+INFO: Merge N: Gudiyatham | 1+2
+INFO: Merge N: CIT | 1+1
+INFO: Merge N: Teja | 1+2
+INFO: Merge N: Sarath | 1+2
+INFO: Merge N: VIT | 1+1
+INFO: Merge N: SRM | 1+1
+INFO: Merge N: Tirth | 1+2
+INFO: Merge N: Arun | 1+2
+INFO: Merge N: Chennai | 1+2
+INFO: Merge N: Bhopal | 1+2
+INFO: Merge E: Arun - VIT | 1+1
+INFO: Merge E: SRM - Sarath | 1+1
+INFO: Merge E: CIT - Teja | 1+1
+INFO: Merge E: Arun - Gudiyatham | 1+1
+INFO: Merge E: Tirth - VIT | 1+1
+INFO: Merge E: Chennai - Teja | 1+2
+INFO: Merge E: Chennai - Sarath | 1+2
+INFO: Merge E: Bhopal - Tirth | 1+2
+INFO: In memory DB persist to disk
+INFO: Completed processing file 1/1: D:\RAG\openai_lightrag\Name.docx
+INFO: Document processing pipeline completed
+INFO: Stored 1 new unique documents
+INFO: Processing 1 document(s)
+INFO: Extracting stage 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Processing d-id: doc-194bbb8e5615c5134e413964b9b36796
+INFO:  == LLM cache == saving: default:extract:b7c08a12b0e576897e62ef7c15e905f0
+INFO:  == LLM cache == saving: default:extract:241ef873d5baaf3949b2718cc3b2bb8e
+INFO: Chunk 1 of 1 extracted 3 Ent + 3 Rel
+INFO: Merging stage 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Processing: 3 entities and 3 relations (async: 8)
+INFO: In memory DB persist to disk
+INFO: Completed processing file 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Document processing pipeline completed
+INFO: Stored 1 new unique documents
+INFO: Processing 1 document(s)
+INFO: Extracting stage 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Processing d-id: doc-33bd9010894187eb8bcfa7bc48c2026b
+INFO:  == LLM cache == saving: default:extract:1d9c97d77ad6518d22ec922579284d6e
+INFO:  == LLM cache == saving: default:extract:e3256b5456c72f2c94d96409e731dc2e
+INFO: Chunk 1 of 1 extracted 8 Ent + 7 Rel
+INFO: Merging stage 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Processing: 8 entities and 7 relations (async: 8)
+INFO: In memory DB persist to disk
+INFO: Completed processing file 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Document processing pipeline completed
+INFO: Stored 1 new unique documents
+INFO: Processing 1 document(s)
+INFO: Extracting stage 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Processing d-id: doc-075cbfb42197412472e6d80625482fc6
+INFO:  == LLM cache == saving: default:extract:42b7f752c03f7e877f6e3c4a0b681673
+INFO:  == LLM cache == saving: default:extract:49492188a1f3e04f340fdaae0ac4f25b
+INFO: Chunk 1 of 1 extracted 16 Ent + 12 Rel
+INFO: Merging stage 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Processing: 16 entities and 12 relations (async: 8)
+INFO: In memory DB persist to disk
+INFO: Completed processing file 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Document processing pipeline completed
+INFO: Stored 1 new unique documents
+INFO: Processing 1 document(s)
+INFO: Extracting stage 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Processing d-id: doc-33e688533bfc897a52389fb64dfd6e23
+INFO:  == LLM cache == saving: default:extract:399e7ee450bc128308b42c2ec1045f62
+INFO:  == LLM cache == saving: default:extract:cc52e1da29890af19c924d9061193930
+INFO: Chunk 1 of 1 extracted 5 Ent + 9 Rel
+INFO: Merging stage 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Processing: 5 entities and 9 relations (async: 8)
+INFO: In memory DB persist to disk
+INFO: Completed processing file 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Document processing pipeline completed
+INFO: Stored 1 new unique documents
+INFO: Processing 1 document(s)
+INFO: Extracting stage 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Processing d-id: doc-0c7ceaa0bf8d544ea5d2516028f9654c
+INFO:  == LLM cache == saving: default:extract:fb3d541032002e695dd9fba5073282a6
+INFO:  == LLM cache == saving: default:extract:aabc5a5815ce33e73d0a965fd13840a8
+INFO: Chunk 1 of 1 extracted 9 Ent + 8 Rel
+INFO: Merging stage 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Processing: 9 entities and 8 relations (async: 8)
+INFO: Merge N: Nokia Networks | 1+1
+INFO: Merge N: Arun Kumar | 1+1
+INFO: Merge N: D:/RAG/SimpleLightRag/files/ArunKumar.pdf | 1+1
+INFO: Merge E: Arun Kumar - Nokia Networks | 1+1
+INFO: In memory DB persist to disk
+INFO: Completed processing file 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Document processing pipeline completed
+INFO: Stored 1 new unique documents
+INFO: Processing 1 document(s)
+INFO: Extracting stage 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Processing d-id: doc-fe6c983d583955b36f61b49a08b4b0af
+INFO:  == LLM cache == saving: default:extract:a7a89378134bde6543edd1778983128d
+INFO:  == LLM cache == saving: default:extract:e777aeed92e443ff63bf91982111e577
+INFO: Chunk 1 of 1 extracted 5 Ent + 6 Rel
+INFO: Merging stage 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Processing: 5 entities and 6 relations (async: 8)
+INFO: Merge N: VIT | 1+2
+INFO: In memory DB persist to disk
+INFO: Completed processing file 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Document processing pipeline completed
+INFO: Stored 1 new unique documents
+INFO: Processing 1 document(s)
+INFO: Extracting stage 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Processing d-id: doc-76cacf9729fd87c8ee33f6ecc7a1ccba
+INFO:  == LLM cache == saving: default:extract:485146da490de50fd2c0f781497e3fb8
+INFO:  == LLM cache == saving: default:extract:f5d2cacbd137780af30fd7f990372ff9
+INFO: Chunk 1 of 1 extracted 6 Ent + 6 Rel
+INFO: Merging stage 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Processing: 6 entities and 6 relations (async: 8)
+INFO: Merge N: Arun Kumar A B | 1+1
+INFO: LLM merge N: VIT | 1+3
+INFO: Merge N: CGPA of 8.57 | 1+1
+INFO: Merge N: Software Technology | 1+1
+INFO:  == LLM cache == saving: default:extract:076f3fe286e59122cb3131f1061e9f01
+INFO: Merge E: Arun Kumar A B - VIT | 1+1
+INFO: In memory DB persist to disk
+INFO: Completed processing file 1/1: D:\RAG\openai_lightrag\output.txt
+INFO: Document processing pipeline completed
+INFO: Storage Finalization completed!
+INFO: Faiss index loaded with 57 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_entities.index
+INFO: Faiss index loaded with 68 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_relationships.index
+INFO: Faiss index loaded with 8 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_chunks.index
+WARNING: Rerank is enabled but no rerank_model_func provided. Reranking will be skipped.
+INFO: Process 10088 KV load full_docs with 8 records
+INFO: Process 10088 KV load text_chunks with 8 records
+INFO: Process 10088 KV load llm_response_cache with 17 records
+INFO: Process 10088 doc status load doc_status with 8 records
+INFO: Connected to chunk-entity-relation at neo4j://127.0.0.1:7687
+INFO: Connected to chunk-entity-relation at neo4j://127.0.0.1:7687
+INFO: Storage Initialization completed!
+INFO: No new unique documents were found.
+INFO: No documents to process
+INFO: Storage Finalization completed!
+INFO: Creating a new event loop in main thread.
+INFO: Faiss index loaded with 57 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_entities.index
+INFO: Faiss index loaded with 68 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_relationships.index
+INFO: Faiss index loaded with 8 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_chunks.index
+WARNING: Rerank is enabled but no rerank_model_func provided. Reranking will be skipped.
+INFO: Process 48232 KV load full_docs with 8 records
+INFO: Process 48232 KV load text_chunks with 8 records
+INFO: Process 48232 KV load llm_response_cache with 17 records
+INFO: Process 48232 doc status load doc_status with 8 records
+INFO: Connected to chunk-entity-relation at neo4j://127.0.0.1:7687
+INFO: Connected to chunk-entity-relation at neo4j://127.0.0.1:7687
+INFO: Storage Initialization completed!
+INFO: Creating a new event loop in main thread.
+INFO: Faiss index loaded with 57 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_entities.index
+INFO: Faiss index loaded with 68 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_relationships.index
+INFO: Faiss index loaded with 8 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_chunks.index
+WARNING: Rerank is enabled but no rerank_model_func provided. Reranking will be skipped.
+INFO: Process 39700 KV load full_docs with 8 records
+INFO: Process 39700 KV load text_chunks with 8 records
+INFO: Process 39700 KV load llm_response_cache with 17 records
+INFO: Process 39700 doc status load doc_status with 8 records
+INFO: Connected to chunk-entity-relation at neo4j://127.0.0.1:7687
+INFO: Connected to chunk-entity-relation at neo4j://127.0.0.1:7687
+INFO: Storage Initialization completed!
+INFO: Creating a new event loop in main thread.
+INFO: Faiss index loaded with 57 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_entities.index
+INFO: Faiss index loaded with 68 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_relationships.index
+INFO: Faiss index loaded with 8 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_chunks.index
+WARNING: Rerank is enabled but no rerank_model_func provided. Reranking will be skipped.
+INFO: Process 49044 KV load full_docs with 8 records
+INFO: Process 49044 KV load text_chunks with 8 records
+INFO: Process 49044 KV load llm_response_cache with 17 records
+INFO: Process 49044 doc status load doc_status with 8 records
+INFO: Connected to chunk-entity-relation at neo4j://127.0.0.1:7687
+INFO: Connected to chunk-entity-relation at neo4j://127.0.0.1:7687
+INFO: Storage Initialization completed!
+INFO: Creating a new event loop in main thread.
+INFO: Faiss index loaded with 57 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_entities.index
+INFO: Faiss index loaded with 68 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_relationships.index
+INFO: Faiss index loaded with 8 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_chunks.index
+WARNING: Rerank is enabled but no rerank_model_func provided. Reranking will be skipped.
+INFO: Process 45412 KV load full_docs with 8 records
+INFO: Process 45412 KV load text_chunks with 8 records
+INFO: Process 45412 KV load llm_response_cache with 17 records
+INFO: Process 45412 doc status load doc_status with 8 records
+INFO: Connected to chunk-entity-relation at neo4j://127.0.0.1:7687
+INFO: Connected to chunk-entity-relation at neo4j://127.0.0.1:7687
+INFO: Storage Initialization completed!
+INFO: Creating a new event loop in main thread.
+INFO: Faiss index loaded with 57 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_entities.index
+INFO: Faiss index loaded with 68 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_relationships.index
+INFO: Faiss index loaded with 8 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_chunks.index
+WARNING: Rerank is enabled but no rerank_model_func provided. Reranking will be skipped.
+INFO: Process 52864 KV load full_docs with 8 records
+INFO: Process 52864 KV load text_chunks with 8 records
+INFO: Process 52864 KV load llm_response_cache with 17 records
+INFO: Process 52864 doc status load doc_status with 8 records
+INFO: Connected to chunk-entity-relation at neo4j://127.0.0.1:7687
+INFO: Connected to chunk-entity-relation at neo4j://127.0.0.1:7687
+INFO: Storage Initialization completed!
+INFO: Creating a new event loop in main thread.
+INFO: Faiss index loaded with 57 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_entities.index
+INFO: Faiss index loaded with 68 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_relationships.index
+INFO: Faiss index loaded with 8 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_chunks.index
+WARNING: Rerank is enabled but no rerank_model_func provided. Reranking will be skipped.
+INFO: Process 52184 KV load full_docs with 8 records
+INFO: Process 52184 KV load text_chunks with 8 records
+INFO: Process 52184 KV load llm_response_cache with 17 records
+INFO: Process 52184 doc status load doc_status with 8 records
+INFO: Connected to chunk-entity-relation at neo4j://127.0.0.1:7687
+INFO: Connected to chunk-entity-relation at neo4j://127.0.0.1:7687
+INFO: Storage Initialization completed!
+INFO: Stored 1 new unique documents
+INFO: Processing 1 document(s)
+INFO: Extracting stage 1/1: D:\RAG\openai_lightrag\files\Arun Kumar A B Resume.pdf
+INFO: Processing d-id: doc-ad72cb9f2e6374359add5bef2e576a61
+INFO: limit_async: 8 new workers initialized
+INFO: limit_async: 4 new workers initialized
+INFO:  == LLM cache == saving: default:extract:16ac5eead15c500e31293920821a358b
+INFO:  == LLM cache == saving: default:extract:b936f8b935b2ca301a502f75cd3b4a93
+INFO: Chunk 1 of 1 extracted 13 Ent + 12 Rel
+INFO: Merging stage 1/1: D:\RAG\openai_lightrag\files\Arun Kumar A B Resume.pdf
+INFO: Processing: 13 entities and 12 relations (async: 8)
+INFO: In memory DB persist to disk
+INFO: Completed processing file 1/1: D:\RAG\openai_lightrag\files\Arun Kumar A B Resume.pdf
+INFO: Document processing pipeline completed
+INFO: Stored 1 new unique documents
+INFO: Processing 1 document(s)
+INFO: Extracting stage 1/1: D:\RAG\openai_lightrag\files\Arun Kumar A B Resume.pdf
+INFO: Processing d-id: doc-955f8515ad7bf450ff85f3bf4c7498c8
+INFO:  == LLM cache == saving: default:extract:fded1a9e6a2fcc6e85ef77a23e5dbafe
+INFO:  == LLM cache == saving: default:extract:bdc908474216e1df93d5db85ca1a39bf
+INFO: Chunk 1 of 1 extracted 12 Ent + 8 Rel
+INFO: Merging stage 1/1: D:\RAG\openai_lightrag\files\Arun Kumar A B Resume.pdf
+INFO: Processing: 12 entities and 8 relations (async: 8)
+INFO: Merge N: LangChain | 1+1
+INFO: Merge N: Python | 1+1
+INFO: In memory DB persist to disk
+INFO: Completed processing file 1/1: D:\RAG\openai_lightrag\files\Arun Kumar A B Resume.pdf
+INFO: Document processing pipeline completed
+INFO: Stored 1 new unique documents
+INFO: Processing 1 document(s)
+INFO: Extracting stage 1/1: D:\RAG\openai_lightrag\files\Arun Kumar A B Resume.pdf
+INFO: Processing d-id: doc-6c8e771bc9d3db74f04681b2cfcbb99e
+INFO:  == LLM cache == saving: default:extract:a001c325f65d4ae71b93c6627e23e961
+INFO: Document processing pipeline completed
+INFO: Creating a new event loop in main thread.

@@ -1,0 +1,24 @@
+INFO: Faiss index loaded with 10 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_entities.index
+INFO: Faiss index loaded with 11 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_relationships.index
+INFO: Faiss index loaded with 1 vectors from D:\RAG\openai_lightrag\project_b\faiss_index_chunks.index
+WARNING: Rerank is enabled but no rerank_model_func provided. Reranking will be skipped.
+INFO: Process 7228 doc status load doc_status with 0 records
+INFO: Connected to chunk-entity-relation at neo4j://127.0.0.1:7687
+INFO: Connected to chunk-entity-relation at neo4j://127.0.0.1:7687
+INFO: Storage Initialization completed!
+INFO: Created collection: project_b_full_docs
+INFO: Created collection: project_b_text_chunks
+INFO: Created collection: project_b_llm_response_cache
+INFO: limit_async: 4 new workers initialized
+INFO:  == LLM cache == saving: local:keywords:54a34b3b113432035ca43b7f720f3e7c
+INFO: Process 7228 building query context...
+INFO: Query nodes: Arun, University name, Location, Degree program, top_k: 40, cosine: 0.3
+INFO: limit_async: 8 new workers initialized
+INFO: Local query: 8 entites, 14 relations
+INFO: Initial context: 8 entities, 14 relations, 0 chunks
+INFO: Getting text chunks based on truncated entities and relations...
+WARNING: No valid text chunks found
+WARNING: No valid text units found
+INFO: Final context: 8 entities, 14 relations, 0 chunks
+INFO:  == LLM cache == saving: local:query:54a34b3b113432035ca43b7f720f3e7c
+INFO: Storage Finalization completed!

@@ -1,0 +1,142 @@
+{
+  "chunk-b45fd9d264e75a41ad16ebbe0da85c4e": {
+    "tokens": 34,
+    "content": "Name Age College Area Arun 23 VIT Gudiyatham Teja 23 CIT Chennai Sarath 22 SRM Chennai Tirth 23 VIT Bhopal",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-b45fd9d264e75a41ad16ebbe0da85c4e",
+    "file_path": "D:\\RAG\\openai_lightrag\\Name.docx",
+    "llm_cache_list": [
+      "default:extract:f3b072f2318f27a0e840c462300a22f2",
+      "default:extract:0114d5ff97e47cff7660e1cc55b8408f"
+    ],
+    "create_time": 1758524671,
+    "update_time": 1758524711,
+    "_id": "chunk-b45fd9d264e75a41ad16ebbe0da85c4e"
+  },
+  "chunk-194bbb8e5615c5134e413964b9b36796": {
+    "tokens": 17,
+    "content": "LightRAG demo log file: D:\\RAG\\lightrag_demo.log",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-194bbb8e5615c5134e413964b9b36796",
+    "file_path": "D:\\RAG\\openai_lightrag\\output.txt",
+    "llm_cache_list": [
+      "default:extract:b7c08a12b0e576897e62ef7c15e905f0",
+      "default:extract:241ef873d5baaf3949b2718cc3b2bb8e"
+    ],
+    "create_time": 1758524721,
+    "update_time": 1758524735,
+    "_id": "chunk-194bbb8e5615c5134e413964b9b36796"
+  },
+  "chunk-33bd9010894187eb8bcfa7bc48c2026b": {
+    "tokens": 297,
+    "content": "Deleting old file:: D:\\RAG\\openai_lightrag\\graph_chunk_entity_relation.graphml\nDeleting old file:: D:\\RAG\\openai_lightrag\\kv_store_doc_status.json\nDeleting old file:: D:\\RAG\\openai_lightrag\\kv_store_full_docs.json\nDeleting old file:: D:\\RAG\\openai_lightrag\\kv_store_text_chunks.json\nDeleting old file:: D:\\RAG\\openai_lightrag\\vdb_chunks.json\nDeleting old file:: D:\\RAG\\openai_lightrag\\vdb_entities.json\nDeleting old file:: D:\\RAG\\openai_lightrag\\vdb_relationships.json\nINFO: Created new empty graph\nINFO:nano-vectordb:Init {'embedding_dim': 1536, 'metric': 'cosine', 'storage_file': 'D:\\\\RAG\\\\openai_lightrag\\\\vdb_entities.json'} 0 data\nINFO:nano-vectordb:Init {'embedding_dim': 1536, 'metric': 'cosine', 'storage_file': 'D:\\\\RAG\\\\openai_lightrag\\\\vdb_relationships.json'} 0 data\nINFO:nano-vectordb:Init {'embedding_dim': 1536, 'metric': 'cosine', 'storage_file': 'D:\\\\RAG\\\\openai_lightrag\\\\vdb_chunks.json'} 0 data",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-33bd9010894187eb8bcfa7bc48c2026b",
+    "file_path": "D:\\RAG\\openai_lightrag\\output.txt",
+    "llm_cache_list": [
+      "default:extract:1d9c97d77ad6518d22ec922579284d6e",
+      "default:extract:e3256b5456c72f2c94d96409e731dc2e"
+    ],
+    "create_time": 1758524740,
+    "update_time": 1758524776,
+    "_id": "chunk-33bd9010894187eb8bcfa7bc48c2026b"
+  },
+  "chunk-075cbfb42197412472e6d80625482fc6": {
+    "tokens": 311,
+    "content": "INFO:nano-vectordb:Init {'embedding_dim': 1536, 'metric': 'cosine', 'storage_file': 'D:\\\\RAG\\\\openai_lightrag\\\\vdb_chunks.json'} 0 data\nWARNING: Rerank is enabled but no rerank_model_func provided. Reranking will be skipped.\nINFO: Process 9984 KV load full_docs with 0 records\nINFO: Process 9984 KV load text_chunks with 0 records\nINFO: Process 9984 KV load llm_response_cache with 40 records\nINFO: Process 9984 doc status load doc_status with 0 records\nLoading file: ArunKumar.pdf\nTotal Chunks: 3\nINFO: Stored 1 new unique documents\nINFO: Storage Initialization completed!\nINFO: Processing 1 document(s)\nINFO: Extracting stage 1/1: D:/RAG/SimpleLightRag/files/ArunKumar.pdf\nINFO: Processing d-id: doc-3ecd02628f35a40aa7cb8b72f04d4835\nINFO: limit_async: 8 new workers initialized\nINFO: Chunk 1 of 1 extracted 9 Ent + 8 Rel\nINFO: Merging stage 1/1: D:/RAG/SimpleLightRag/files/ArunKumar.pdf\nINFO: Processing: 9 entities and 8 relations (async: 8)\nINFO: Writing graph with 9 nodes, 8 edges",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-075cbfb42197412472e6d80625482fc6",
+    "file_path": "D:\\RAG\\openai_lightrag\\output.txt",
+    "llm_cache_list": [
+      "default:extract:42b7f752c03f7e877f6e3c4a0b681673",
+      "default:extract:49492188a1f3e04f340fdaae0ac4f25b"
+    ],
+    "create_time": 1758524785,
+    "update_time": 1758524814,
+    "_id": "chunk-075cbfb42197412472e6d80625482fc6"
+  },
+  "chunk-33e688533bfc897a52389fb64dfd6e23": {
+    "tokens": 332,
+    "content": "INFO: Merging stage 1/1: D:/RAG/SimpleLightRag/files/ArunKumar.pdf\nINFO: Processing: 9 entities and 8 relations (async: 8)\nINFO: Writing graph with 9 nodes, 8 edges\nINFO: In memory DB persist to disk\nINFO: Completed processing file 1/1: D:/RAG/SimpleLightRag/files/ArunKumar.pdf\nINFO: Document processing pipeline completed\nINFO: Stored 1 new unique documents\nINFO: Processing 1 document(s)\nINFO: Extracting stage 1/1: D:/RAG/SimpleLightRag/files/ArunKumar.pdf\nINFO: Processing d-id: doc-906559ba4accfb4e3ce01110f823b003\nINFO: Chunk 1 of 1 extracted 11 Ent + 9 Rel\nINFO: Merging stage 1/1: D:/RAG/SimpleLightRag/files/ArunKumar.pdf\nINFO: Processing: 11 entities and 9 relations (async: 8)\nINFO: Merge N: Nokia Networks | 1+1\nINFO: Merge N: C++ | 1+1\nINFO: Merge N: Python | 1+1\nINFO: Merge E: C++ - Nokia Networks | 1+1\nINFO: Writing graph with 17 nodes, 16 edges\nINFO: In memory DB persist to disk\nINFO: Completed processing file 1/1: D:/RAG/SimpleLightRag/files/ArunKumar.pdf",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-33e688533bfc897a52389fb64dfd6e23",
+    "file_path": "D:\\RAG\\openai_lightrag\\output.txt",
+    "llm_cache_list": [
+      "default:extract:399e7ee450bc128308b42c2ec1045f62",
+      "default:extract:cc52e1da29890af19c924d9061193930"
+    ],
+    "create_time": 1758524820,
+    "update_time": 1758524837,
+    "_id": "chunk-33e688533bfc897a52389fb64dfd6e23"
+  },
+  "chunk-0c7ceaa0bf8d544ea5d2516028f9654c": {
+    "tokens": 294,
+    "content": "INFO: Merge E: C++ - Nokia Networks | 1+1\nINFO: Writing graph with 17 nodes, 16 edges\nINFO: In memory DB persist to disk\nINFO: Completed processing file 1/1: D:/RAG/SimpleLightRag/files/ArunKumar.pdf\nINFO: Document processing pipeline completed\nINFO: Stored 1 new unique documents\nINFO: Processing 1 document(s)\nINFO: Extracting stage 1/1: D:/RAG/SimpleLightRag/files/ArunKumar.pdf\nINFO: Processing d-id: doc-26e5a6e4618083d7c84317d1f30e163f\nINFO: Chunk 1 of 1 extracted 12 Ent + 10 Rel\nINFO: Merging stage 1/1: D:/RAG/SimpleLightRag/files/ArunKumar.pdf\nINFO: Processing: 12 entities and 10 relations (async: 8)\nINFO: Merge N: GoldNest | 1+1\nINFO: Writing graph with 28 nodes, 26 edges\nINFO: In memory DB persist to disk\nINFO: Completed processing file 1/1: D:/RAG/SimpleLightRag/files/ArunKumar.pdf\nINFO: Document processing pipeline completed\nInserted 3 chunks from folder: D:/RAG/SimpleLightRag/files/",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-0c7ceaa0bf8d544ea5d2516028f9654c",
+    "file_path": "D:\\RAG\\openai_lightrag\\output.txt",
+    "llm_cache_list": [
+      "default:extract:fb3d541032002e695dd9fba5073282a6",
+      "default:extract:aabc5a5815ce33e73d0a965fd13840a8"
+    ],
+    "create_time": 1758524844,
+    "update_time": 1758524863,
+    "_id": "chunk-0c7ceaa0bf8d544ea5d2516028f9654c"
+  },
+  "chunk-fe6c983d583955b36f61b49a08b4b0af": {
+    "tokens": 240,
+    "content": "=====================\nQuery mode: local\n=====================\n### Education Background of Arun Kumar A B\n\nArun Kumar A B is pursuing his M.Tech Integrated in Software Technology at VIT (Vellore Institute of Technology). As of now, he is expected to complete his program in 2024.\n\n### Summary\n\nVIT serves as the institution for his Master's degree, emphasizing his specialization in Software Technology.\n\n### References\n- [KG] D:/RAG/SimpleLightRag/files/ArunKumar.pdf\n\n=====================\nQuery mode: global\n=====================\n### Education of Arun Kumar A B\n\nArun Kumar A B completed his M.Tech Integrated in Software Technology at VIT (Vellore Institute of Technology). He has a CGPA of 8.57 and his studies span from 2019 to 2024.\n\n### Current Status\n\nAs of now, he is still enrolled at VIT, enhancing his knowledge and skills in the field of Software Technology.\n\n### References\n\n- [KG] D:/RAG/SimpleLightRag/files/ArunKumar.pdf\n- [KG] D:/RAG/SimpleLightRag/files/ArunKumar.pdf",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-fe6c983d583955b36f61b49a08b4b0af",
+    "file_path": "D:\\RAG\\openai_lightrag\\output.txt",
+    "llm_cache_list": [
+      "default:extract:a7a89378134bde6543edd1778983128d",
+      "default:extract:e777aeed92e443ff63bf91982111e577"
+    ],
+    "create_time": 1758524868,
+    "update_time": 1758524886,
+    "_id": "chunk-fe6c983d583955b36f61b49a08b4b0af"
+  },
+  "chunk-76cacf9729fd87c8ee33f6ecc7a1ccba": {
+    "tokens": 137,
+    "content": "### References\n\n- [KG] D:/RAG/SimpleLightRag/files/ArunKumar.pdf\n- [KG] D:/RAG/SimpleLightRag/files/ArunKumar.pdf\n\n=====================\nQuery mode: hybrid\n=====================\nArun Kumar A B completed his M.Tech Integrated in Software Technology at VIT (Vellore Institute of Technology). He has a CGPA of 8.57 and has been enrolled in this program from 2019 to 2024.\n\n### References\n- [KG] D:/RAG/SimpleLightRag/files/ArunKumar.pdf\nINFO: Storage Finalization completed!\n\nDone!",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-76cacf9729fd87c8ee33f6ecc7a1ccba",
+    "file_path": "D:\\RAG\\openai_lightrag\\output.txt",
+    "llm_cache_list": [
+      "default:extract:485146da490de50fd2c0f781497e3fb8",
+      "default:extract:f5d2cacbd137780af30fd7f990372ff9"
+    ],
+    "create_time": 1758524891,
+    "update_time": 1758524919,
+    "_id": "chunk-76cacf9729fd87c8ee33f6ecc7a1ccba"
+  },
+  "chunk-ad72cb9f2e6374359add5bef2e576a61": {
+    "tokens": 220,
+    "content": "Arun Kumar A B\n/githubGitHub | /linkedinLinkedIn | /globeLeetcode | /envelopeabarunkumar13@gmail.com | /mobile7904252862\nSKILLS\nLanguages and Frameworks: Python, MySQL, Langchain, ReactJs, NodeJs,Java,Docker,Redis\nProblem Solving: Solved 300+ problems on Leetcode\nEXPERIENCE\nTCS - Systems Engineer Gen AI, FastAPI, LangChain, RAG November 2024 - Present\n• Knowledge Graph & Multi-PDF Q&A System – Designed and implemented an end-to-end pipeline\nto handle large document sets. Ingested PDFs, extracted text, chunked content, and generated embeddings\nusing sentence transformers. Stored vectors in a Pinecone vector database and integrated with LangChain for\nsemantic search. Enabled users to ask natural language questions and retrieve context-aware answers with\nsource citations. Reduced document search time from hours to seconds.\n• Resume Standardizer & Parser – Built a resume-to-JSON pipeline leveraging LangChain with LLMs and",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-ad72cb9f2e6374359add5bef2e576a61",
+    "file_path": "D:\\RAG\\openai_lightrag\\files\\Arun Kumar A B Resume.pdf",
+    "llm_cache_list": [
+      "default:extract:16ac5eead15c500e31293920821a358b",
+      "default:extract:b936f8b935b2ca301a502f75cd3b4a93"
+    ],
+    "create_time": 1758533885,
+    "update_time": 1758533910,
+    "_id": "chunk-ad72cb9f2e6374359add5bef2e576a61"
+  },
+  "chunk-955f8515ad7bf450ff85f3bf4c7498c8": {
+    "tokens": 198,
+    "content": "source citations. Reduced document search time from hours to seconds.\n• Resume Standardizer & Parser – Built a resume-to-JSON pipeline leveraging LangChain with LLMs and\ncustom prompts to extract structured data from resumes/CVs. S. Automated data extraction and conversion\ninto a standard schema, enabling consistent downstream processing.\n• Product Reviewer (GitHub Repository Q&A) – Built a code intelligence platform that processes a given\nGitHub repository to answer architecture, code quality, and implementation-speciﬁc questions. Leveraged\nGraphCodeBERT for code embeddings, LangChain for retrieval prompt orchestration, and GitHub API for\nﬁle ingestion. Created a pre-deﬁned question set to review products automatically, and also supported ad-hoc\nQ&A for deeper code insights\nNokia Networks - Student Trainee C++, Python November 2023 - June 2024\n• Developed functions for decoding and encoding messages in 5G-SA mode within a framework to facilitate",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-955f8515ad7bf450ff85f3bf4c7498c8",
+    "file_path": "D:\\RAG\\openai_lightrag\\files\\Arun Kumar A B Resume.pdf",
+    "llm_cache_list": [
+      "default:extract:fded1a9e6a2fcc6e85ef77a23e5dbafe",
+      "default:extract:bdc908474216e1df93d5db85ca1a39bf"
+    ],
+    "create_time": 1758533921,
+    "update_time": 1758533941,
+    "_id": "chunk-955f8515ad7bf450ff85f3bf4c7498c8"
+  }
+}
